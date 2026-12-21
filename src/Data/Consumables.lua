@@ -2,7 +2,7 @@ local addonName, addonTable = ...
 addonTable.ConsumablesData = addonTable.ConsumablesData or {}
 
 local consumablesData = {
-	updated = "2026-12-20 06:01:12",
+	updated = "2026-12-21 06:01:14",
 
 	[1] = {
 		specs = {
@@ -2141,8 +2141,8 @@ local consumablesData = {
 				["enchants"] = {
 					{
 						slot = "Weapon",
-						itemID = 244031,
-						itemName = "Enchant Weapon - Arcane Mastery",
+						itemID = 273072,
+						itemName = "Enchant Weapon - Rite of the Hash'ey",
 						quality = 3,
 						priority = 1,
 					},
