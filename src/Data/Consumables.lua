@@ -2,7 +2,7 @@ local addonName, addonTable = ...
 addonTable.ConsumablesData = addonTable.ConsumablesData or {}
 
 local consumablesData = {
-	updated = "2026-12-24 06:01:13",
+	updated = "2026-12-25 06:01:12",
 
 	[1] = {
 		specs = {
